@@ -5,7 +5,7 @@
 
 * moscow 2.1.3
 * Debriefing & briefing 2.1.1
-* teamcanvas 2.1.2
+* teamcanvas 2.1.1
 * Stand ups 2.2.1
 * kampvuur sessie 2.2.3
 * project board 2.2.1 & 2.2.2
