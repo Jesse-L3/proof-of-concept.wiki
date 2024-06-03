@@ -25,6 +25,7 @@
 * Api 2.4.3
 * Serverside 2.4.3 
 * node 2.4.3
+* semastisch 2.1.2
 
  Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 
