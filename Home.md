@@ -14,6 +14,11 @@
  Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 
 * uml diagram 2.4.2
+* mobile first 2.1.2
+* wireflow  wireframe 2.4.2
+* ux design 2.4.2
+* sitemap 2.4.2
+* pseudo code 2.4.1 
 
  Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 
